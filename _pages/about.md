@@ -35,7 +35,7 @@ Throughout my academic journey, I have been fortunate to receive support from me
 
 
 # 🔥 News
-- *2026.12*: &nbsp;🥳 My first paper during my internship at Microsoft comes out! Feel free to check out the [paper](https://arxiv.org/pdf/2612.12229).
+- *2026.12*: &nbsp;🥳 My first [paper](https://arxiv.org/pdf/2612.12229) during my internship at Microsoft comes out! Feel free to check it out.
 - *2026.09*: &nbsp;🥳 I will join Microsoft as a research intern; two papers are accepted by NeurIPS 2026; both of my first-author EMNLP papers are selected for oral presentation!
 - *2026.08*: &nbsp;🥳 Two papers are accepted by EMNLP 2026 Main Conference, see you in Budapest (virtually)!
 - *2026.02*: &nbsp;🥳 I will join University of Alberta as a Thesis-based M.Sc. student!
