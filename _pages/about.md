@@ -91,7 +91,8 @@ Throughout my academic journey, I have been fortunate to receive support from me
 </style>
 
 - <span class="badge paper-venue-badge">Preprint</span> **<a class="paper-title" href="https://arxiv.org/pdf/2612.12229">Coding Agents (Don't) Adhere to Process Requirements</a>**<br>
-<u><strong>Zipeng Ling</strong></u>, Dayi Lin, Prachi Patel, et al.
+<u><strong>Zipeng Ling</strong></u>, Dayi Lin, Prachi Patel, et al.<br>
+*<strong>Now Shipping in <i class="fab fa-github" aria-hidden="true"></i> GitHub Copilot</strong>*
 
 <!-- Separator: keeps each paper in its own list so the spacing between entries stays consistent. -->
 
