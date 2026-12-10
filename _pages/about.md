@@ -108,7 +108,7 @@ Preprint -->
 
 - <span class="badge paper-venue-badge">EMNLP’26 Main</span> **<a class="paper-title" href="https://arxiv.org/pdf/2604.14121">Correct Prediction, Wrong Steps? Consensus Reasoning Knowledge Graph for Robust Chain-of-Thought Synthesis</a>**<br>
 <u><strong>Zipeng Ling</strong></u>, Shuliang Liu, Seonil Son, et al.<br>
-*<strong><span style="color: red;">Oral Presentation (3.7%)</span> · Invited Talk at University of Toronto</strong>*
+*<strong><span style="color: red;">Oral Presentation (3.7%)</span></strong>*
 
 
 <!-- - <span class="badge" style="position: relative; display: inline-block; margin-right: 0.5em; margin-top: 0; margin-left: 0;">preprint</span> **Evaluating and Improving Reasoning Traces  via Fine-Grained and Term-Driven Analysis** [Arxiv TBD] <u><strong>Zipeng Ling</strong></u>, Zhaoyang Wang, Shi Qiu, Huaxiu Yao. -->
